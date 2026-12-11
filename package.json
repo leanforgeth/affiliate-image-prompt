@@ -1,0 +1,45 @@
+{
+  "name": "affiliate-image-prompt",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Write multi-aspect-ratio image prompts (9:16, 4:5, 3:4, 1:1, 16:9, 2:1) for social commerce and Affiliate across 22 UGC and catalog styles.",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/leanforgeth/affiliate-image-prompt.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "affiliate-image-prompt": "./bin/affiliate-image-prompt.mjs"
+  },
+  "files": [
+    "bin/affiliate-image-prompt.mjs",
+    "skills/affiliate-image-prompt/**",
+    "LICENSE",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "validate": "PYTHONDONTWRITEBYTECODE=1 python3 scripts/validate_package.py",
+    "export:gemini": "PYTHONDONTWRITEBYTECODE=1 python3 scripts/export_gemini_skill.py",
+    "test": "PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tests -v"
+  },
+  "keywords": [
+    "agent-skills",
+    "affiliate",
+    "ugc-image",
+    "multi-aspect-ratio",
+    "google-flow",
+    "nano-banana",
+    "social-commerce",
+    "pi-package"
+  ],
+  "pi": {
+    "skills": [
+      "./skills/affiliate-image-prompt"
+    ]
+  }
+}

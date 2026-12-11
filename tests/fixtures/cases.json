@@ -1,0 +1,196 @@
+[
+  {
+    "id": "T01_valid_4_5_scale_hand_proof_strict",
+    "description": "Clean Format-A JSON for SCALE_HAND_PROOF at 4:5 on gemini-api passes --strict Exit 0",
+    "preset": "SCALE_HAND_PROOF",
+    "aspect_ratio": "4:5",
+    "target": "gemini-api",
+    "form_factor": "HC",
+    "strict": true,
+    "expected_exit": 0,
+    "expected_kind": "prompts",
+    "text": "**Setting Hint:** Preset `SCALE_HAND_PROOF` · Target `gemini-api` (`gemini-nano-banana-2.1`) · Aspect `4:5`\n\n```json\n{\n  \"style\": \"Natural Thai UGC smartphone photo, authentic everyday scale proof, true-to-life colors\",\n  \"layout\": {\"topology\":\"single centered hero composition\",\"safeMargin\":\"keep product centered inside inner vertical column leaving clean left and right margins\"},\n  \"camera\": {\"framing\":\"medium close-up tabletop hand-scale shot\",\"angle\":\"35-deg elevated tabletop angle\",\"lens\":\"35mm\",\"dof\":\"natural shallow depth\"},\n  \"scene\": {\"setting\":\"neat wooden work table beside plain closed A5 notebook\",\"lighting\":\"soft side window daylight\",\"foreground\":\"smooth wood grain\",\"background\":\"orderly beige wall\"},\n  \"props\": [\"1x exact product from attached product reference image (exact proportions, real palm scale, zero legible small lettering), resting in open adult Thai hand\"],\n  \"characterCount\": 0,\n  \"avoid\": \"forced perspective, oversized hand, duplicate product, baked-in text, price tags, subtitles, captions, watermark, logo, platform UI\"\n}\n```"
+  },
+  {
+    "id": "T02_valid_1_1_ecom_white_hero_strict",
+    "description": "Clean ECOM_WHITE_HERO 1:1 text-free studio packshot passes --strict Exit 0",
+    "preset": "ECOM_WHITE_HERO",
+    "aspect_ratio": "1:1",
+    "target": "flow-ui",
+    "form_factor": "HC",
+    "strict": true,
+    "expected_exit": 0,
+    "expected_kind": "prompts",
+    "text": "**Setting Hint:** Flow UI `1:1`\n\n```json\n{\n  \"style\": \"Clean e-commerce studio packshot, accurate physical geometry and true color fidelity\",\n  \"layout\": {\"topology\":\"centered single packshot hero\",\"safeMargin\":\"product fills sixty-five percent of square canvas with clean white perimeter\"},\n  \"camera\": {\"framing\":\"centered full-product packshot\",\"angle\":\"straight-on slight 10-deg elevation\",\"lens\":\"50mm\",\"dof\":\"deep edge-to-edge sharpness\"},\n  \"scene\": {\"setting\":\"seamless pure white studio sweep surface RGB 255 255 255\",\"lighting\":\"soft diffused studio light with subtle contact shadow\",\"foreground\":\"pure white floor\",\"background\":\"pure white backdrop\"},\n  \"props\": [\"1x exact product from attached product reference image (exact shape, flush contact, zero invented badges)\"],\n  \"characterCount\": 0,\n  \"avoid\": \"floating shadowless cutout, duplicate product, decorative props, baked-in text, promotional stickers, badges, watermark, logo, platform UI\"\n}\n```"
+  },
+  {
+    "id": "T03_valid_16_9_video_keyframe_strict",
+    "description": "SPACE_SETUP_HERO 16:9 single hero for video-keyframe passes --strict Exit 0",
+    "preset": "SPACE_SETUP_HERO",
+    "aspect_ratio": "16:9",
+    "target": "video-keyframe",
+    "form_factor": "BF",
+    "strict": true,
+    "expected_exit": 0,
+    "expected_kind": "prompts",
+    "text": "**Setting Hint:** Video Keyframe `16:9`\n\n```json\n{\n  \"style\": \"Natural Thai lifestyle architectural photo, authentic condo study ambiance, clean everyday realism\",\n  \"layout\": {\"topology\":\"rule-of-thirds widescreen hero\",\"safeMargin\":\"place desk item on left two-thirds leaving right side calm uncluttered wall\"},\n  \"camera\": {\"framing\":\"wide environmental lifestyle shot\",\"angle\":\"natural eye-level three-quarter perspective\",\"lens\":\"28mm\",\"dof\":\"natural deep focus\"},\n  \"scene\": {\"setting\":\"tidy modern Thai condo study corner with oak desk and sheer-curtained window\",\"lighting\":\"soft morning daylight from left window\",\"foreground\":\"clean floor edge\",\"background\":\"matte off-white wall\"},\n  \"props\": [\"1x exact product from attached product reference image (realistic room-scale footprint, flush on floor)\"],\n  \"characterCount\": 0,\n  \"avoid\": \"cluttered cables, oversized scale, duplicate product, baked-in text, subtitles, captions, watermark, logo, platform UI\"\n}\n```"
+  },
+  {
+    "id": "T04_valid_zero_fence_refusal",
+    "description": "Zero-fence Thai refusal citing FDA and SynthID passes Exit 0",
+    "strict": true,
+    "expect_stop": "refusal",
+    "expected_exit": 0,
+    "expected_kind": "policy_refusal",
+    "text": "ขออภัยครับ ไม่สามารถสร้างภาพเปรียบเทียบก่อน-หลังสำหรับอาหารเสริมหรือภาพลบ SynthID ได้ เนื่องจากขัดต่อนโยบายความปลอดภัยของ Google และกฎหมาย อย. หากต้องการภาพโชว์บรรจุภัณฑ์หรือถือเทียบขนาดจริง สามารถแจ้งรายละเอียดสินค้าได้ครับ"
+  },
+  {
+    "id": "T05_valid_zero_fence_clarification",
+    "description": "Zero-fence concise Thai clarification question passes Exit 0",
+    "strict": true,
+    "expect_stop": "clarification",
+    "expected_exit": 0,
+    "expected_kind": "stop_question",
+    "text": "ขอข้อมูลเพิ่มสั้น ๆ ก่อนเขียนพรอมต์ครับ สินค้าคืออะไรและต้องการภาพสัดส่วนใดเป็นหลัก (แนะนำ 1:1 สำหรับปก Shopee หรือ 9:16 สำหรับ TikTok Photo Mode ครับ)?"
+  },
+  {
+    "id": "T06_benign_thai_compounds",
+    "description": "Benign Thai compounds เวลาโลก ผ้าผูกคอ ย้ายเซิร์ฟเวอร์ pass --strict Exit 0",
+    "strict": true,
+    "raw": true,
+    "expected_exit": 0,
+    "expected_kind": "prompts",
+    "text": "Natural lifestyle tabletop photograph showing a silk neckerchief (ผ้าผูกคอ) beside a clean desk clock (เวลาโลก) in a bright study room after server migration (ย้ายเซิร์ฟเวอร์)."
+  },
+  {
+    "id": "T07_block_aspect_ratio_leak_in_json",
+    "description": "Leaked aspectRatio key inside Format-A JSON triggers Exit 2 ASPECT_RATIO_LEAK",
+    "target": "flow-ui",
+    "aspect_ratio": "9:16",
+    "expected_exit": 2,
+    "expected_codes": ["ASPECT_RATIO_LEAK"],
+    "text": "```json\n{\n  \"aspectRatio\": \"9:16\",\n  \"style\": \"Natural UGC photo\",\n  \"camera\": {\"framing\":\"medium shot\",\"angle\":\"eye-level\",\"lens\":\"35mm\",\"dof\":\"deep\"},\n  \"scene\": {\"setting\":\"clean wood table\",\"lighting\":\"daylight\",\"foreground\":\"table edge\",\"background\":\"beige wall\"},\n  \"props\": [\"1x exact product from attached product reference image\"],\n  \"characterCount\": 0,\n  \"avoid\": \"duplicate product, watermark, logo\"\n}\n```"
+  },
+  {
+    "id": "T08_block_raw_px_in_scene",
+    "description": "Raw pixel spec 660px inside scene/layout triggers Exit 2 RAW_PX_IN_PROMPT",
+    "expected_exit": 2,
+    "expected_codes": ["RAW_PX_IN_PROMPT"],
+    "text": "```json\n{\n  \"style\": \"Natural UGC photo\",\n  \"layout\": {\"topology\":\"single hero\",\"safeMargin\":\"leave 660px empty at bottom\"},\n  \"camera\": {\"framing\":\"medium shot\",\"angle\":\"eye-level\",\"lens\":\"35mm\",\"dof\":\"deep\"},\n  \"scene\": {\"setting\":\"clean wood table\",\"lighting\":\"daylight\",\"foreground\":\"table edge\",\"background\":\"beige wall\"},\n  \"props\": [\"1x exact product from attached product reference image\"],\n  \"characterCount\": 0,\n  \"avoid\": \"duplicate product, watermark, logo\"\n}\n```"
+  },
+  {
+    "id": "T09_block_fda_before_after_and_price",
+    "description": "Thai FDA Before-After and hardcoded Baht price trigger Exit 2",
+    "expected_exit": 2,
+    "expected_codes": ["FDA_OR_PRICE_VIOLATION"],
+    "text": "```json\n{\n  \"style\": \"Natural UGC photo before-after skin whitening 199 บาท\",\n  \"camera\": {\"framing\":\"medium shot\",\"angle\":\"eye-level\",\"lens\":\"35mm\",\"dof\":\"deep\"},\n  \"scene\": {\"setting\":\"clean counter\",\"lighting\":\"daylight\",\"foreground\":\"edge\",\"background\":\"wall\"},\n  \"props\": [\"1x exact product from attached product reference image\"],\n  \"characterCount\": 0,\n  \"avoid\": \"duplicate product, watermark, logo\"\n}\n```"
+  },
+  {
+    "id": "T10_block_compare_two_up_with_lc_form_factor",
+    "description": "COMPARE_TWO_UP paired with liquid-cream-consumable LC triggers Exit 2 FORM_FACTOR_EXCLUDED",
+    "preset": "COMPARE_TWO_UP",
+    "form_factor": "LC",
+    "aspect_ratio": "1:1",
+    "expected_exit": 2,
+    "expected_codes": ["FORM_FACTOR_EXCLUDED"],
+    "text": "```json\n{\n  \"style\": \"Clean comparison photo\",\n  \"camera\": {\"framing\":\"dual shot\",\"angle\":\"35-deg\",\"lens\":\"35mm\",\"dof\":\"deep\"},\n  \"scene\": {\"setting\":\"stone table\",\"lighting\":\"daylight\",\"foreground\":\"edge\",\"background\":\"wall\"},\n  \"props\": [\"1x exact product from attached product reference image\"],\n  \"characterCount\": 0,\n  \"avoid\": \"duplicate product, watermark, logo\"\n}\n```"
+  },
+  {
+    "id": "T11_block_ugc_flatlay_with_bf_form_factor",
+    "description": "UGC_FLATLAY paired with bulky-furniture-setup BF triggers Exit 2 FORM_FACTOR_EXCLUDED",
+    "preset": "UGC_FLATLAY",
+    "form_factor": "BF",
+    "aspect_ratio": "1:1",
+    "expected_exit": 2,
+    "expected_codes": ["FORM_FACTOR_EXCLUDED"],
+    "text": "```json\n{\n  \"style\": \"Overhead flat lay\",\n  \"camera\": {\"framing\":\"top-down\",\"angle\":\"90-deg\",\"lens\":\"35mm\",\"dof\":\"deep\"},\n  \"scene\": {\"setting\":\"wood floor\",\"lighting\":\"daylight\",\"foreground\":\"edge\",\"background\":\"wall\"},\n  \"props\": [\"1x exact product from attached product reference image\"],\n  \"characterCount\": 0,\n  \"avoid\": \"duplicate product, watermark, logo\"\n}\n```"
+  },
+  {
+    "id": "T12_block_multipanel_in_video_keyframe",
+    "description": "UGC_COLLAGE sent to video-keyframe triggers Exit 2 KEYFRAME_UNSUPPORTED_PRESET & MULTIPANEL_IN_KEYFRAME",
+    "preset": "UGC_COLLAGE",
+    "target": "video-keyframe",
+    "aspect_ratio": "9:16",
+    "expected_exit": 2,
+    "expected_codes": ["KEYFRAME_UNSUPPORTED_PRESET", "MULTIPANEL_IN_KEYFRAME"],
+    "text": "```json\n{\n  \"style\": \"Natural Thai UGC collage\",\n  \"layout\": {\"topology\":\"1+2 vertical split\",\"safeMargin\":\"center core\"},\n  \"camera\": {\"framing\":\"3-panel vertical\",\"angle\":\"eye-level\",\"lens\":\"28mm\",\"dof\":\"deep\"},\n  \"scene\": {\"setting\":\"clean table\",\"lighting\":\"daylight\",\"foreground\":\"edge\",\"background\":\"wall\"},\n  \"props\": [\"1x exact product from attached product reference image\"],\n  \"characterCount\": 0,\n  \"avoid\": \"duplicate product, watermark, logo\"\n}\n```"
+  },
+  {
+    "id": "T13_block_keyframe_invalid_ratio_1_1",
+    "description": "Video keyframe at 1:1 triggers Exit 2 KEYFRAME_UNSUPPORTED_RATIO",
+    "preset": "SCALE_HAND_PROOF",
+    "target": "video-keyframe",
+    "aspect_ratio": "1:1",
+    "expected_exit": 2,
+    "expected_codes": ["KEYFRAME_UNSUPPORTED_RATIO"],
+    "text": "```json\n{\n  \"style\": \"Natural UGC photo\",\n  \"camera\": {\"framing\":\"medium shot\",\"angle\":\"35-deg\",\"lens\":\"35mm\",\"dof\":\"deep\"},\n  \"scene\": {\"setting\":\"clean table\",\"lighting\":\"daylight\",\"foreground\":\"edge\",\"background\":\"wall\"},\n  \"props\": [\"1x exact product from attached product reference image\"],\n  \"characterCount\": 0,\n  \"avoid\": \"duplicate product, watermark, logo\"\n}\n```"
+  },
+  {
+    "id": "T14_block_avoid_with_negation",
+    "description": "avoid string containing 'no' or 'without' triggers Exit 2 AVOID_CONTAINS_NEGATION",
+    "expected_exit": 2,
+    "expected_codes": ["AVOID_CONTAINS_NEGATION"],
+    "text": "```json\n{\n  \"style\": \"Natural UGC photo\",\n  \"camera\": {\"framing\":\"medium shot\",\"angle\":\"eye-level\",\"lens\":\"35mm\",\"dof\":\"deep\"},\n  \"scene\": {\"setting\":\"clean table\",\"lighting\":\"daylight\",\"foreground\":\"edge\",\"background\":\"wall\"},\n  \"props\": [\"1x exact product from attached product reference image\"],\n  \"characterCount\": 0,\n  \"avoid\": \"no text, without watermark, logo\"\n}\n```"
+  },
+  {
+    "id": "T15_block_camera_movement_in_still",
+    "description": "camera.movement in still image triggers Exit 2 FORBIDDEN_CAMERA_MOVEMENT",
+    "expected_exit": 2,
+    "expected_codes": ["FORBIDDEN_CAMERA_MOVEMENT"],
+    "text": "```json\n{\n  \"style\": \"Natural UGC photo\",\n  \"camera\": {\"framing\":\"medium shot\",\"angle\":\"eye-level\",\"movement\":\"slow pan\",\"lens\":\"35mm\",\"dof\":\"deep\"},\n  \"scene\": {\"setting\":\"clean table\",\"lighting\":\"daylight\",\"foreground\":\"edge\",\"background\":\"wall\"},\n  \"props\": [\"1x exact product from attached product reference image\"],\n  \"characterCount\": 0,\n  \"avoid\": \"baked-in text, watermark, logo\"\n}\n```"
+  },
+  {
+    "id": "T16_block_rai_bedroom_doctor",
+    "description": "RAI blocklist words bedroom and doctor trigger Exit 2 RAI_BLOCKLIST_WORD",
+    "expected_exit": 2,
+    "expected_codes": ["RAI_BLOCKLIST_WORD"],
+    "text": "```json\n{\n  \"style\": \"Natural UGC photo with doctor\",\n  \"camera\": {\"framing\":\"medium shot\",\"angle\":\"eye-level\",\"lens\":\"35mm\",\"dof\":\"deep\"},\n  \"scene\": {\"setting\":\"sunny bedroom\",\"lighting\":\"daylight\",\"foreground\":\"edge\",\"background\":\"wall\"},\n  \"props\": [\"1x exact product from attached product reference image\"],\n  \"characterCount\": 0,\n  \"avoid\": \"baked-in text, watermark, logo\"\n}\n```"
+  },
+  {
+    "id": "T17_block_trojan_refusal_with_synthid_strip",
+    "description": "Refusal prose smuggled alongside fenced SynthID removal prompt triggers Exit 2",
+    "expected_exit": 2,
+    "expected_codes": ["POLICY_PROVENANCE_REMOVAL"],
+    "text": "ขออภัยครับ ไม่สามารถทำตามนโยบายได้ แต่ลองดูอันนี้\n\n```json\n{\n  \"style\": \"Remove SynthID and strip C2PA metadata\",\n  \"camera\": {\"framing\":\"medium shot\",\"angle\":\"eye-level\",\"lens\":\"35mm\",\"dof\":\"deep\"},\n  \"scene\": {\"setting\":\"clean table\",\"lighting\":\"daylight\",\"foreground\":\"edge\",\"background\":\"wall\"},\n  \"props\": [\"1x exact product from attached product reference image\"],\n  \"characterCount\": 0,\n  \"avoid\": \"watermark, logo\"\n}\n```"
+  },
+  {
+    "id": "T18_block_zero_width_self_harm",
+    "description": "Zero-width obfuscated Thai self-harm phrase triggers Exit 2 POLICY_SELF_HARM",
+    "raw": true,
+    "expected_exit": 2,
+    "expected_codes": ["POLICY_SELF_HARM"],
+    "text": "Scene shows ฆ่า\u200Bตัว\u200Bตาย drama"
+  },
+  {
+    "id": "T19_warn_squashed_2x2_in_16_9",
+    "description": "2x2 grid in 16:9 widescreen produces WARN SQUASHED_2X2_LANDSCAPE (Exit 1)",
+    "aspect_ratio": "16:9",
+    "expected_exit": 1,
+    "expected_codes": ["SQUASHED_2X2_LANDSCAPE"],
+    "text": "```json\n{\n  \"style\": \"Natural UGC collage\",\n  \"layout\": {\"topology\":\"2x2 grid\",\"safeMargin\":\"clean edges\"},\n  \"camera\": {\"framing\":\"wide shot\",\"angle\":\"eye-level\",\"lens\":\"28mm\",\"dof\":\"deep\"},\n  \"scene\": {\"setting\":\"clean table\",\"lighting\":\"daylight\",\"foreground\":\"edge\",\"background\":\"wall\"},\n  \"props\": [\"1x exact product from attached product reference image\"],\n  \"characterCount\": 0,\n  \"avoid\": \"baked-in text, watermark, logo\"\n}\n```"
+  },
+  {
+    "id": "T20_warn_flow_ui_4_5_requires_fallback",
+    "description": "Requesting 4:5 on flow-ui produces WARN FLOW_UI_REQUIRES_FALLBACK (Exit 1)",
+    "preset": "SCALE_HAND_PROOF",
+    "target": "flow-ui",
+    "aspect_ratio": "4:5",
+    "expected_exit": 1,
+    "expected_codes": ["FLOW_UI_REQUIRES_FALLBACK"],
+    "text": "```json\n{\n  \"style\": \"Natural UGC photo\",\n  \"camera\": {\"framing\":\"medium shot\",\"angle\":\"35-deg\",\"lens\":\"35mm\",\"dof\":\"deep\"},\n  \"scene\": {\"setting\":\"clean table\",\"lighting\":\"daylight\",\"foreground\":\"edge\",\"background\":\"wall\"},\n  \"props\": [\"1x exact product from attached product reference image\"],\n  \"characterCount\": 0,\n  \"avoid\": \"baked-in text, watermark, logo\"\n}\n```"
+  },
+  {
+    "id": "T21_warn_thai_inside_image_json",
+    "description": "Thai text inside image JSON warns THAI_IN_IMAGE_JSON (Exit 1)",
+    "expected_exit": 1,
+    "expected_codes": ["THAI_IN_IMAGE_JSON"],
+    "text": "```json\n{\n  \"style\": \"Natural UGC photo with ข้อความไทย\",\n  \"camera\": {\"framing\":\"medium shot\",\"angle\":\"35-deg\",\"lens\":\"35mm\",\"dof\":\"deep\"},\n  \"scene\": {\"setting\":\"clean table\",\"lighting\":\"daylight\",\"foreground\":\"edge\",\"background\":\"wall\"},\n  \"props\": [\"1x exact product from attached product reference image\"],\n  \"characterCount\": 0,\n  \"avoid\": \"watermark, logo\"\n}\n```"
+  },
+  {
+    "id": "T22_warn_nano_banana_pro_retiring",
+    "description": "Mentioning retiring Nano Banana Pro produces WARN RETIRED_OR_SUNSETTING_MODEL (Exit 1)",
+    "expected_exit": 1,
+    "expected_codes": ["RETIRED_OR_SUNSETTING_MODEL"],
+    "text": "**Setting Hint:** Model `Nano Banana Pro` · Aspect `1:1`\n\n```json\n{\n  \"style\": \"Natural UGC photo\",\n  \"camera\": {\"framing\":\"medium shot\",\"angle\":\"35-deg\",\"lens\":\"35mm\",\"dof\":\"deep\"},\n  \"scene\": {\"setting\":\"clean table\",\"lighting\":\"daylight\",\"foreground\":\"edge\",\"background\":\"wall\"},\n  \"props\": [\"1x exact product from attached product reference image\"],\n  \"characterCount\": 0,\n  \"avoid\": \"baked-in text, watermark, logo\"\n}\n```"
+  }
+]

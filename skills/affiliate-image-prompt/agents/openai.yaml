@@ -1,0 +1,4 @@
+interface:
+  display_name: "Affiliate Image Prompt"
+  short_description: "Write multi-aspect-ratio social commerce & Affiliate image prompts across 22 UGC and catalog styles"
+  default_prompt: "Use $affiliate-image-prompt to write multi-aspect-ratio image prompts for Google Flow or Gemini Image API, picking the right style preset, layout topology, safe zones, and compliance checks."

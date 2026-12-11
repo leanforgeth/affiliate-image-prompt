@@ -1,0 +1,11 @@
+{
+  "name": "affiliate-image-prompt",
+  "version": "1.0.0",
+  "description": "Write multi-aspect-ratio image prompts (9:16, 4:5, 3:4, 1:1, 16:9, 2:1) for social commerce and Affiliate across 22 UGC and catalog styles.",
+  "author": {
+    "name": "LeanForgeTH",
+    "url": "https://github.com/leanforgeth"
+  },
+  "repository": "https://github.com/leanforgeth/affiliate-image-prompt",
+  "license": "MIT"
+}
